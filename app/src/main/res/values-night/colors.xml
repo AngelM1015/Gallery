@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- axi0 re-theme: DESIGN-TOKENS.md §1-§3 (dark values) -->
+    <color name="color_primary">#F6A04D</color>
+    <color name="color_primary_dark">#87521B</color>
+    <color name="color_accent">#F6A04D</color>
+    <color name="default_text_color">#EFE0D5</color>
+    <color name="default_background_color">#060403</color>
+    <color name="default_primary_color">#F6A04D</color>
+    <color name="default_app_icon_color">#F6A04D</color>
+    <color name="default_accent_color">#F6A04D</color>
+    <color name="you_primary_color">#F6A04D</color>
+    <color name="you_primary_dark_color">#87521B</color>
+    <color name="you_surface_color">#19120C</color>
+    <color name="you_dialog_background_color">#0A0A0C</color>
+    <color name="you_neutral_text_color">#EFE0D5</color>
+    <color name="activated_item_foreground">#33F6A04D</color>
+    <color name="splash_background">#060403</color>
+    <color name="crop_image_view_background">#BB000000</color>
+    <color name="circle_black_background">#66000000</color>
+</resources>

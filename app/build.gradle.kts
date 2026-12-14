@@ -125,7 +125,7 @@ android {
         )
     }
 
-    namespace = project.property("APP_ID").toString()
+    namespace = "org.fossify.gallery" // code namespace stays upstream; APP_ID carries the fork identity
 
     lint {
         checkReleaseBuilds = false

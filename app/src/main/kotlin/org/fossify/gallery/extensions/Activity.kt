@@ -116,6 +116,7 @@ fun SimpleActivity.launchAbout() {
         LICENSE_PICASSO or LICENSE_EXOPLAYER or LICENSE_SANSELAN or LICENSE_FILTERS or LICENSE_GESTURE_VIEWS or LICENSE_APNG
 
     val faqItems = arrayListOf(
+        FAQItem(R.string.about_attribution_title, R.string.about_attribution_text),
         FAQItem(R.string.faq_3_title, R.string.faq_3_text),
         FAQItem(R.string.faq_12_title, R.string.faq_12_text),
         FAQItem(R.string.faq_7_title, R.string.faq_7_text),
